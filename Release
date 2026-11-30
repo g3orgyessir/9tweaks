@@ -6,3 +6,7 @@ Codename: ios9tweaks
 Architectures: iphoneos-arm64
 Components: main
 Description: iOS 9 and iOS 10 look tweaks for iOS 15 (rootless)
+MD5Sum:
+ b47f0247490b9292ed9fe59396e84253 2578 Packages
+SHA256:
+ 5e4d1b97711c4fc545a2d9470658df7c9fe48395df59c7faa0aabf2c5a750830 2578 Packages
