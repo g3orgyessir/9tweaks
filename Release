@@ -8,5 +8,11 @@ Components: main
 Description: iOS 9 and iOS 10 look tweaks for iOS 15 (rootless)
 MD5Sum:
  b47f0247490b9292ed9fe59396e84253 2578 Packages
+ dd215eadcf2bfabb1c1f8a063bfd6bf9 1219 Packages.bz2
+ 754a88c26ab5d4fdcf2552ac5d92454e 1180 Packages.xz
+ c12101dfc73451e68b9847d0afe01059 1099 Packages.gz
 SHA256:
  5e4d1b97711c4fc545a2d9470658df7c9fe48395df59c7faa0aabf2c5a750830 2578 Packages
+ ea32ba30e03b2cb4bb89dacb36a5748ded05527357e2514081f47f2e80143da3 1219 Packages.bz2
+ 6b44c8405e30910d5b523339a7d6b57c741a4678344dc21631fda09946b82c39 1180 Packages.xz
+ 187d80dcf805a1c9f977e62583ffeab9a3dedf2680dab80f7ac57951828a50b6 1099 Packages.gz
