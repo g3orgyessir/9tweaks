@@ -1,3 +1,35 @@
+Package: com.example.slidetounlock9
+Version: 0.5.0
+Architecture: iphoneos-arm64
+Maintainer: you
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/com.example.slidetounlock9_0.5.0_iphoneos-arm64.deb
+Size: 40168
+MD5sum: e36bbb09fb178b6b3a0b02371122a221
+SHA1: 2419d7b7f18603f45343670ecdd40cd7a767068b
+SHA256: fceefbc323c09d41c0cfb99aab20af1cad8b890f6273c657caf054ae2c735477
+Section: Tweaks
+Description: iOS 7-9 style lock screen, slide to unlock and Control Center
+Author: you
+Name: SlideToUnlock9
+
+Package: com.local.ninecontrolcenter
+Version: 1.7.0
+Architecture: iphoneos-arm64
+Maintainer: you
+Installed-Size: 452
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 17.0)
+Filename: debs/com.local.ninecontrolcenter_1.7.0_iphoneos-arm64.deb
+Size: 72350
+MD5sum: 9649c3c9226263a78e52df1ca7b21110
+SHA1: 592ebd079c2d5138cd2c4948d8f1be7e8b6ef5cf
+SHA256: e2248dddba44650b96f0df59a6520b13087685da27c2f9b5bccdcdfd330ec7ce
+Section: Tweaks
+Description: Personal tweak: iOS 9.3 Control Center on iOS 15 (iPhone 7). Layout, physics and artwork from Apple's iOS 9.3 SpringBoard. Long-press the top grabber for the iOS 15 Control Center (screen recording). Includes Apple images; personal use only, do not redistribute.
+Author: you
+Name: NineControlCenter
+
 Package: com.local.nineunlock
 Version: 1.9.0
 Architecture: iphoneos-arm64
