@@ -10,7 +10,7 @@ MD5sum: da805e6a7ac1bc9fe95ef9a4c02bf37f
 SHA1: 3239cb00c0edd1b5b6e4bb6a513b066f5b66a965
 SHA256: 9bafb5e1b0879088f372c9db82119cf7a6af45c317f444b8bf0587735528ea43
 Section: Tweaks
-Description: Personal tweak: iOS 9 slide to unlock on the iOS 15 lock screen, all from iOS 9.3 SpringBoard: Apple's own shimmering text view, position, tint and slide threshold. Only a swipe on the slider unlocks; hides Press Home to open.
+Description: Personal tweak: iOS 9 "slide to unlock" on the iOS 15 lock screen, all from iOS 9.3 SpringBoard: Apple's own shimmering text view, position, tint, slide threshold and blur. Only a swipe on the slider unlocks; hides "Press Home to open".
 Author: you
 Name: NineUnlock
 
@@ -29,3 +29,4 @@ Section: Tweaks
 Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations plus the iOS 10 input pause, for iOS 15 and 16 on home-button and Face ID iPhones. Values read from Apple firmware.
 Author: you
 Name: TenAnimations
+
