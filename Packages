@@ -14,6 +14,21 @@ Description: iOS 7-9 style lock screen, slide to unlock and Control Center
 Author: you
 Name: SlideToUnlock9
 
+Package: com.local.ios9icons
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: you
+Depends: com.spark.snowboard
+Filename: debs/com.local.ios9icons_1.3.0_iphoneos-arm64.deb
+Size: 303880
+MD5sum: 302536cc8c00dc512116fe15ef4116b4
+SHA1: 59743e47c5e8dd2ea4e52d5c11c7925e1543bd13
+SHA256: 69cdb8276ddd879b295b8811994e9594737743eb3f87e6d475aec920116a4ea5
+Section: Themes
+Description: Personal SnowBoard theme: iOS 9 stock app icons (31) and iOS 9 Settings icons (52). From Apple's iOS 9.3 Simulator: Safari, Camera, Photos, Contacts, Maps, Health, Wallet, Settings, Reminders, News, Files and the Settings icons. From iOS 10.3.3 (same designs as iOS 9): App Store, Messages, Music, Phone, Mail, Notes, Clock, Weather, Calculator, Compass, Voice Memos, iTunes Store, Podcasts, Books, FaceTime, Tips, Stocks, Watch, Find My (Find iPhone) and TV (Videos). For personal use only; do not redistribute.
+Author: you
+Name: iOS 9 Icons
+
 Package: com.local.ninecontrolcenter
 Version: 1.7.0
 Architecture: iphoneos-arm64
