@@ -1,19 +1,3 @@
-Package: com.local.ninelayout
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: you
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.local.ninelayout_1.0.0_iphoneos-arm64.deb
-Size: 4588
-MD5sum: d1097eb5bc1717a07792b9c0a4f525e6
-SHA1: a857840369cb43682840c355bf94e30bc5fc8d4b
-SHA256: 9494fb054bc190a2920f94b9e08f932d979abb491ff6ac10142610a048068dd9
-Section: Tweaks
-Description: iOS 9 home screen icon positions on iOS 15 (iPhone 7, 4.7-inch): grid and dock, using values read from Apple's iOS 9.3 SpringBoard.
-Author: you
-Name: NineLayout
-
 Package: com.local.nineunlock
 Version: 1.9.0
 Architecture: iphoneos-arm64
@@ -45,19 +29,3 @@ Section: Tweaks
 Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations plus the iOS 10 input pause, for iOS 15 and 16 on home-button and Face ID iPhones. Values read from Apple firmware.
 Author: you
 Name: TenAnimations
-
-Package: com.local.tenswitcher
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: you
-Installed-Size: 172
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.local.tenswitcher_1.0.0_iphoneos-arm64.deb
-Size: 9318
-MD5sum: 576dd39ab7793d7c37d775277e502d16
-SHA1: c5b88a0cfaaae954de3db96e184f616ebc5b38b0
-SHA256: 98ebd285e6c0debf51de6b81700742ad30e186fd265ee921e2f9d13fe5551512
-Section: Tweaks
-Description: The iOS 10.3.3 app switcher on iOS 15 (iPhone 7): deck layout, card fades, corners, blurred wallpaper background, timings and input pause, using values read from Apple firmware.
-Author: you
-Name: TenSwitcher
