@@ -45,6 +45,38 @@ Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations
 Author: you
 Name: TenAnimations
 
+Package: com.yourname.siri9
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: You
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.yourname.siri9_1.0.0_iphoneos-arm64.deb
+Size: 9554
+MD5sum: 657d763ec0437d2e149fa17c2ef3c9e9
+SHA1: 3583656be169f906e9f7a35abfce215400c42786
+SHA256: 3fd31ab71bad422c5d7e5b9dd0909f39a76fba77ef4ebfab71b97419757c7109
+Section: Tweaks
+Description: iOS 9 style full-screen Siri look on iOS 16.
+Author: You
+Name: SIRI9
+
+Package: com.yourname.slidetounlock9
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: You
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.yourname.slidetounlock9_1.3.1_iphoneos-arm64.deb
+Size: 14784
+MD5sum: 9388efbce918b84cb8a0f21348919919
+SHA1: ea5b6b46f2f7ee567865dbded287a637bffc5c97
+SHA256: f682fec82fbc7c15106391dcfee1fa2b94e1fbf1529c885a98be19a2f4dd1a64
+Section: Tweaks
+Description: Classic iOS 9 style "slide to unlock" for the iOS 16 lock screen.
+Author: You
+Name: SlideToUnlock9
+
 Package: com.yourname.vol9
 Version: 1.1.0
 Architecture: iphoneos-arm64
