@@ -45,3 +45,19 @@ Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations
 Author: you
 Name: TenAnimations
 
+Package: com.yourname.slidetounlock9
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: You
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.yourname.slidetounlock9_1.1.1_iphoneos-arm64.deb
+Size: 14058
+MD5sum: 5842fc1785070cba3a54eed22f04bce5
+SHA1: 25f43c032e7c79d13484eddad69a92005a9471a8
+SHA256: e3638520044101c5b5705eae43c538363317e31be93c585e487c6ab27e6f3ad2
+Section: Tweaks
+Description: Classic iOS 9 style "slide to unlock" for the iOS 16 lock screen.
+Author: You
+Name: SlideToUnlock9
+
