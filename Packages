@@ -45,3 +45,37 @@ Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations
 Author: you
 Name: TenAnimations
 
+Package: com.yourname.slidetounlock9
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: You
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.yourname.slidetounlock9_1.2.1_iphoneos-arm64.deb
+Size: 14692
+MD5sum: 0745c234fae069d19ba8e66442cac889
+SHA1: 6ed79406524225fdf1bce21948f18ee34462540c
+SHA256: 0b989f2f5bc6531799194483963b6d92e82584344690810ee71894ef5b0eaf20
+Section: Tweaks
+Description: Classic iOS 9 style "slide to unlock" for the iOS 16 lock screen.
+Author: You
+Name: SlideToUnlock9
+
+Package: com.yourname.vol9
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: You
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.yourname.volumehud9
+Replaces: com.yourname.volumehud9
+Filename: debs/com.yourname.vol9_1.1.0_iphoneos-arm64.deb
+Size: 9470
+MD5sum: 0e1e1765e5f46b2caf0b89e2a3ec8581
+SHA1: f1a4c8c754f96792ca3a2ff453dfd42e73f50ea6
+SHA256: aaf6e9e17e757847549e39fad667a0813f0a678c6697eed5026671b2a33a8e14
+Section: Tweaks
+Description: Brings back the big iOS 9 style square volume and silent popup on iOS 16.
+Author: You
+Name: Vol9
+
