@@ -29,6 +29,22 @@ Description: Personal tweak: iOS 9.3 Control Center on iOS 15 (iPhone 7). Layout
 Author: you
 Name: NineControlCenter
 
+Package: com.local.nineunlock12
+Version: 1.9.0
+Architecture: iphoneos-arm
+Maintainer: you
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), firmware (<< 13.0)
+Conflicts: com.local.nineunlock
+Filename: debs/com.local.nineunlock12_1.9.0_iphoneos-arm.deb
+Size: 16484
+MD5sum: a2dfca7e103978fb8bb38c90b52e85e4
+SHA1: a170e7bb96c670622fea4a593f18cc40c563fa2b
+SHA256: dfcb78ac65c633937d431ac18aff55b7fca58db2da613e374d2adf5f17be6097
+Section: Tweaks
+Description: Personal tweak: iOS 9 "slide to unlock" on the iOS 12 lock screen, all from iOS 9.3 SpringBoard: Apple's own shimmering text view, position, tint, slide threshold and blur. Only a swipe on the slider unlocks; hides "Press Home to open".
+Author: you
+Name: NineUnlock (iOS 12)
+
 Package: com.local.tenanimations
 Version: 8.4.0
 Architecture: iphoneos-arm64
@@ -44,6 +60,22 @@ Section: Tweaks
 Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations plus the iOS 10 input pause, for iOS 15 and 16 on home-button and Face ID iPhones. Values read from Apple firmware.
 Author: you
 Name: TenAnimations
+
+Package: com.local.tenanimations12
+Version: 8.4.0
+Architecture: iphoneos-arm
+Maintainer: you
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), firmware (<< 13.0)
+Conflicts: com.local.tenanimations
+Filename: debs/com.local.tenanimations12_8.4.0_iphoneos-arm.deb
+Size: 14804
+MD5sum: e996ab893e720279dbaaea50e0bf9e28
+SHA1: 74d38f798ad5e76963a1bc4972d9fe7c3ee45804
+SHA256: 6061a9646f474adf23b904c39ea4736d042717bc3a8d7613fe7f2c07bb903faa
+Section: Tweaks
+Description: iOS 10.3.3 app open/close (crossfade), folder and unlock animations plus the iOS 10 input pause, for iOS 12 iPhones. Values read from Apple firmware.
+Author: you
+Name: TenAnimations (iOS 12)
 
 Package: com.yourname.siri9
 Version: 1.0.0
